@@ -65,6 +65,7 @@ References:
 * <https://developer.apple.com/videos/play/wwdc2017/506> - "Vision Framework: Building on Core ML", WWDC 2017, intro to Vision
 * <https://developer.apple.com/machine-learning/models/> - see the PoseNet model here, with example MacOS project linked as well as the following tutorial: <https://developer.apple.com/documentation/coreml/detecting_human_body_poses_in_an_image> which then links to the updated "pure" Swift Apple code, using the Apple Vision API: <https://developer.apple.com/documentation/vision/detecting_human_body_poses_in_images>
 * [Open Source Core ML models](https://developer.apple.com/machine-learning/models/) including PoseNet for pose detection and DeeplabV3 for image segmentation (human body foreground/background splitting).
+* <https://flexmonkey.blogspot.com/2015/08/ios-live-camera-controlled-particles-in.html> - many particles reacting to the iPad camera
 * Source for accessing "Facetime" camera on MacOS: <https://github.com/fbukevin/AccessCamera>
 * Above source, but updated for Swift 5: <https://github.com/yagobonardi/AccessCamera>
 * <https://medium.com/@barbulescualex/making-a-custom-camera-in-ios-ea44e3087563> - tutorial on making a custom camera app on iOS, with source: <https://github.com/barbulescualex/iOSCustomCamera>, also link to tutorial on CIFilters for affecting the image using Metal: <https://betterprogramming.pub/using-cifilters-metal-to-make-a-custom-camera-in-ios-c76134993316>, with source: <https://github.com/barbulescualex/iOSMetalCamera>
