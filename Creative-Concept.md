@@ -1,5 +1,3 @@
-# Creative Concept
-
 The project was conceived by [Christien Meindertsma](https://christienmeindertsma.com/) for [Dutch Design Week 2021](https://ddw.nl/), which will be taking place this year in Eindhoven from 16th-24th October 2021. This is the deadline for the project.
 
 The idea is to create a real-time interactive installation that will allow one person at a time to learn about the [atomic composition of the human body](https://en.wikipedia.org/wiki/Composition_of_the_human_body). The installation will have several different modes or acts:
