@@ -2,6 +2,7 @@
 
 Please find more information here on the:
 
+* [Development Todos for discussion in September](Development-Todos-for-discussion-with-Reza-in-September)
 * [Questions/Suggestions/Queries](Questions-Suggestions-Queries)
 * [Creative Concept](Creative-Concept)
 * [Technical Concept for Development on macOS/Swift](Technical-concept-for-development-on-MacOS-Swift)
