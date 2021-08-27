@@ -1,6 +1,6 @@
 1. only one look - the stream with the body phasing in and out - start and end is like a stream , I love love love  how the body appears and dissolves from the stream!
 1. Camera angle adjust - if the camera is placed above or below the screen, so it doesn't have to be in directly in front of the screen, obscuring it
-1. Small particle size:  Pontsize 3
+1. Small particle size: pointsize 3
 1. Slower movement of the stream (perhaps make this adjustible) 
 1. Is this possible? Elements in the body move slightly but stay in place for a while once they are in the body, so if for instance a person jumps or spins around you see the elements move as their body
 1. Faster body tracking, elements reaction quickness is like a mirror, you see your own movement
