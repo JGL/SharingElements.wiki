@@ -9,8 +9,7 @@
 1. Going up to all the chemicals up to copper in the GUI - not just Copper - the full list here <https://en.wikipedia.org/wiki/Composition_of_the_human_body>
 1. Dwell time on the body as a GUI element
 1. General speed of the particles as a GUI element
-
-1. TO DISCUSS: New skeleton structure for how the points are connected
+1. TO DISCUSS: New skeleton structure for how the points are connected - push the hips out a little?
 1. TO DISCUSS: Timed changes between showing each element on their own and all the elements, is this possible in time? Could we add English audio samples too?
 1. ~~Audio output? voices? music? Samples?~~
 1. ~~The title is now : Sharing Elements~~
