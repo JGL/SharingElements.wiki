@@ -10,6 +10,7 @@
 1. TO DISCUSS: Slower movement of the stream (perhaps make this adjustible) - too slow, phasing lost? How to balance between this and the next one?
 1. TO DISCUSS: Faster body tracking, elements reaction quickness is like a mirror, you see your own movement
 1. TO DISCUSS: Is this possible? Elements in the body move slightly but stay in place for a while once they are in the body, so if for instance a person jumps or spins around you see the elements move as their body
+1. TO DISCUSS: New skeleton structure for how the points are connected
 1. TO DISCUSS: Timed changes between showing each element on their own and all the elements, is this possible in time? Could we add English audio samples too?
 1. ~~Audio output? voices? music? Samples?~~
 1. ~~The title is now : Sharing Elements~~
