@@ -2,7 +2,7 @@
 1. Christien will share her new body shape!
 1. ~~Defaulting to full screen~~
 1. ~~Defaulting to no GUI~~
-1. Defaulting to hidden mouse? M to show/hide?
+1. ~~Defaulting to hidden mouse? M to show/hide?~~
 1. Camera angle adjust - if the camera is placed above or below the screen, so it doesn't have to be in directly in front of the screen, obscuring it
 1. ~~Small particle size: pointsize 3 as default~~
 1. Going up to a million particles - drop down to select between 256*256, 512*512 and 1024*1024?
