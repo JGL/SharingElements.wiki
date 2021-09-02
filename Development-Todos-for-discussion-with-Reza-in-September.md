@@ -12,7 +12,7 @@
 1. ~~Defaulting to hidden mouse? M to show/hide?~~
 1. ~~Small particle size: pointsize 3 as default~~
 1. ~~Going up to a million particles - drop down to select between 256*256, 512*512 and 1024*1024?~~
-1. ~~Going up to all the chemicals up to copper in the GUI - not just Copper - the full list here~~ <https://en.wikipedia.org/wiki/Composition_of_the_human_body>
+1. ~~Going up to all the chemicals up to copper in the GUI - not just Copper - the full list here <https://en.wikipedia.org/wiki/Composition_of_the_human_body>~~ 
 1. ~~Audio output? voices? music? Samples?~~
 1. ~~The title is now : Sharing Elements~~
 1. ~~Other looks are now being made as phsyical analogue elements, posters etc. We don't need to repeat ourselves~~
