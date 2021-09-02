@@ -1,7 +1,7 @@
 1. Only one look - the stream with the body phasing in and out - start and end is like a stream, I love love love how the body appears and dissolves from the stream!
 1. Christien will share her new body shape!
 1. Defaulting to full screen
-1. Defaulting to no GUI
+1. ~~Defaulting to no GUI~~
 1. Defaulting to hidden mouse? M to show/hide?
 1. Camera angle adjust - if the camera is placed above or below the screen, so it doesn't have to be in directly in front of the screen, obscuring it
 1. Small particle size: pointsize 3 as default
