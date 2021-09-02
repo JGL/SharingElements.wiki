@@ -1,16 +1,16 @@
-1. ~~Only one look - the stream with the body phasing in and out - start and end is like a stream, I love love love how the body appears and dissolves from the stream!~~
 1. Christien will share her new body shape!
-1. ~~Defaulting to full screen~~
-1. ~~Defaulting to no GUI~~
-1. ~~Defaulting to hidden mouse? M to show/hide?~~
 1. Camera angle adjust - if the camera is placed above or below the screen, so it doesn't have to be in directly in front of the screen, obscuring it
-1. ~~Small particle size: pointsize 3 as default~~
-1. ~~Going up to a million particles - drop down to select between 256*256, 512*512 and 1024*1024?~~
-1. ~~Going up to all the chemicals up to copper in the GUI - not just Copper - the full list here~~ <https://en.wikipedia.org/wiki/Composition_of_the_human_body>
 1. Dwell time on the body as a GUI element
 1. General speed of the particles as a GUI element
 1. TO DISCUSS: New skeleton structure for how the points are connected - push the hips out a little? Maybe push the neck up a little between the shoulders?
 1. TO DISCUSS: Timed changes between showing each element on their own and all the elements, is this possible in time? Could we add English audio samples too?
+1. ~~Only one look - the stream with the body phasing in and out - start and end is like a stream, I love love love how the body appears and dissolves from the stream!~~
+1. ~~Defaulting to full screen~~
+1. ~~Defaulting to no GUI~~
+1. ~~Defaulting to hidden mouse? M to show/hide?~~
+1. ~~Small particle size: pointsize 3 as default~~
+1. ~~Going up to a million particles - drop down to select between 256*256, 512*512 and 1024*1024?~~
+1. ~~Going up to all the chemicals up to copper in the GUI - not just Copper - the full list here~~ <https://en.wikipedia.org/wiki/Composition_of_the_human_body>
 1. ~~Audio output? voices? music? Samples?~~
 1. ~~The title is now : Sharing Elements~~
 1. ~~Other looks are now being made as phsyical analogue elements, posters etc. We don't need to repeat ourselves~~
