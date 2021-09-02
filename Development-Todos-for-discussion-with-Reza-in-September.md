@@ -6,7 +6,7 @@
 1. Camera angle adjust - if the camera is placed above or below the screen, so it doesn't have to be in directly in front of the screen, obscuring it
 1. ~~Small particle size: pointsize 3 as default~~
 1. ~~Going up to a million particles - drop down to select between 256*256, 512*512 and 1024*1024?~~
-1. Going up to all the chemicals up to copper in the GUI - not just Copper - the full list here <https://en.wikipedia.org/wiki/Composition_of_the_human_body>
+1. ~~Going up to all the chemicals up to copper in the GUI - not just Copper - the full list here~~ <https://en.wikipedia.org/wiki/Composition_of_the_human_body>
 1. Dwell time on the body as a GUI element
 1. General speed of the particles as a GUI element
 1. TO DISCUSS: New skeleton structure for how the points are connected - push the hips out a little? Maybe push the neck up a little between the shoulders?
