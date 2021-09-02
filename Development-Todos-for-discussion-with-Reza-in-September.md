@@ -1,4 +1,4 @@
-1. TO DISCUSS: New skeleton structure for how the points are connected - push the hips out a little? Maybe push the neck up a little between the shoulders?
+1. ~~TO DISCUSS: New skeleton structure for how the points are connected - push the hips out a little? Maybe push the neck up a little between the shoulders? [check out the new hip extension param, this allows us to make the body shape more even, I didn't have time to figure out how to extrude the neck upward]~~
 1. ~~Dwell time on the body as a GUI element~~
 1. ~~General speed of the particles as a GUI element~~ 
 1. ~~TO DISCUSS: Timed changes between showing each element on their own and all the elements, is this possible in time? [new feature, not enough time to design properly, prototyped and the elements who's masses are tiny don't show up and the installation is blank]~~ 
