@@ -1,7 +1,6 @@
-
+1. TO DISCUSS: New skeleton structure for how the points are connected - push the hips out a little? Maybe push the neck up a little between the shoulders?
 1. ~~Dwell time on the body as a GUI element~~
 1. ~~General speed of the particles as a GUI element~~ 
-1. TO DISCUSS: New skeleton structure for how the points are connected - push the hips out a little? Maybe push the neck up a little between the shoulders?
 1. ~~TO DISCUSS: Timed changes between showing each element on their own and all the elements, is this possible in time? [new feature, not enough time to design properly, prototyped and the elements who's masses are tiny don't show up and the installation is blank]~~ 
 1. ~~Could we add English audio samples too? [new feature, will take research and development to do properly]~~
 1. ~~Christien will share her new body shape!~~
