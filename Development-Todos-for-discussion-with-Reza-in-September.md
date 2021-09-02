@@ -1,10 +1,10 @@
 1. Christien will share her new body shape!
-1. Camera angle adjust - if the camera is placed above or below the screen, so it doesn't have to be in directly in front of the screen, obscuring it
 1. Dwell time on the body as a GUI element
 1. General speed of the particles as a GUI element
 1. TO DISCUSS: New skeleton structure for how the points are connected - push the hips out a little? Maybe push the neck up a little between the shoulders?
 1. TO DISCUSS: Timed changes between showing each element on their own and all the elements, is this possible in time? 
 1. Could we add English audio samples too?
+1. ~~Camera angle adjust - if the camera is placed above or below the screen, so it doesn't have to be in directly in front of the screen, obscuring it~~
 1. ~~Only one look - the stream with the body phasing in and out - start and end is like a stream, I love love love how the body appears and dissolves from the stream!~~
 1. ~~Defaulting to full screen~~
 1. ~~Defaulting to no GUI~~
