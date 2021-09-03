@@ -1,4 +1,4 @@
-# Welcome to the BodyElements wiki!
+# Welcome to the Sharing Elements wiki!
 
 Please find more information here on the:
 
